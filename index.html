@@ -610,7 +610,7 @@ body.im-open { overflow: hidden; }
         <a class="btn" href="#context">See how it works</a>
       </div>
       <p class="have-invite"><a href="#have-invite" data-have-invite>Already have an invite? Download Terminus</a></p>
-      <p class="fine mono" style="font-size:12px">v<span data-version>0.1.122</span> · updates itself from signed releases · your own agent subscriptions</p>
+      <p class="fine mono" style="font-size:12px">v<span data-version>0.1.123</span> · updates itself from signed releases · your own agent subscriptions</p>
     </div>
 
     <div class="shot" aria-label="Interactive Terminus app demo">
@@ -1033,7 +1033,7 @@ Fixes #42</div>
           <p>The beta isn't notarised by Apple yet, so macOS warns about every copy. Use Open Anyway in System Settings → Privacy &amp; Security. If it says Terminus "is damaged", or there's no Open Anyway button, run this in Terminal, then open Terminus again:</p>
           <p><code>xattr -dr com.apple.quarantine /Applications/Terminus.app</code></p></details>
         <details><summary><span class="t">How do I connect Claude Code, Codex or Gemini?</span><span class="x">+</span></summary>
-          <p>On first launch Terminus lists every agent, with the ones already on your Mac at the top, so you can connect whichever you have. Later, Settings → Connections → Set up agents shows what's installed, what's signed in and the missing steps. Each command runs in Terminus's own terminal, so you only press Enter. To do it yourself in Terminal instead:</p>
+          <p>Press Connect next to the agent. Terminus installs it, turns it on and opens its sign-in in your browser; you only sign in. On first launch every agent is listed, with the ones already on your Mac at the top. Later, it's Settings → Connections → Set up agents. To do it yourself in Terminal instead:</p>
           <p>Claude Code: <code>curl -fsSL https://claude.ai/install.sh | bash</code>, then <code>claude</code> to sign in.</p>
           <p>Codex: <code>brew install node</code> if you don't have Node 22 or later, then <code>npx -y @openai/codex login</code>.</p>
           <p>Gemini: <code>npm install -g @google/gemini-cli</code>, then <code>gemini</code>, which asks for a Gemini API key.</p></details>
@@ -1079,7 +1079,7 @@ Fixes #42</div>
   <div class="wrap">
     <span class="brand"><img src="icon.png" alt="">Terminus</span>
     <span>Beta</span>
-    <span class="footer-meta">Latest <a href="https://github.com/akshng/terminus-releases/releases" rel="noopener"><span data-version>0.1.122</span></a> · <span data-date>Dec 18</span> · <a href="https://github.com/akshng/terminus-releases/releases" rel="noopener">Release notes</a></span>
+    <span class="footer-meta">Latest <a href="https://github.com/akshng/terminus-releases/releases" rel="noopener"><span data-version>0.1.123</span></a> · <span data-date>Dec 18</span> · <a href="https://github.com/akshng/terminus-releases/releases" rel="noopener">Release notes</a></span>
     <span class="sp"></span>
     <button class="k-btn" type="button" id="keys-open" style="margin:0">Shortcuts <kbd>?</kbd></button>
     <a href="https://github.com/akshng/terminus-releases" rel="noopener">GitHub</a>
